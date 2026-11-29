@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Data & Media (large files — store separately)
+data/videos/*.mp4
+data/videos/*.avi
+data/videos/*.mov
+data/frames/*.jpg
+data/frames/*.png
+
+# Models
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.weights
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb~
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & outputs
+*.log
+runs/
+outputs/
